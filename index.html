@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Landing Page">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <meta name="author" content="Kunal Rawat">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energy Drink</title>
+    <link rel="stylesheet" href="css/energy.css">
+</head>
+
+<body>
+<section>
+    <div class="circle"></div>
+
+    <header>
+        <a href="#" class="logo"><img src="img/logo1.png" alt=""></a>
+        <div class="toggle" onclick="toggleMenu();"></div>
+        <ul class="navigation">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </header>
+
+    <div class="content">
+        <div class="textBox">
+            <h2>It's not just Drink <br>It's <span>EnergyX</span></h2>
+            <p>Energy drinks help to boost energy and improve focus during daily work.</p>
+            <a class="buy" href="#">Buy Now</a>
+            <a class="price_tag">Price: ₹99</a>
+        </div>
+
+        <div class="imgBox">
+            <img src="img/img1.png" class="energy">
+        </div>
+    </div>
+
+    <ul class="thumb">
+        <li><img src="img/thumb1.png" onclick="imgSlider1()"></li>
+        <li><img src="img/thumb2.png" onclick="imgSlider2()"></li>
+        <li><img src="img/thumb3.png" onclick="imgSlider3()"></li>
+    </ul>
+
+    <ul class="sci">
+        <li><a href="#"><img src="img/facebook.png"></a></li>
+        <li><a href="#"><img src="img/twitter.png"></a></li>
+        <li><a href="#"><img src="img/instagram.png"></a></li>
+    </ul>
+</section>
+
+<script>
+function imgSlider1() {
+    document.querySelector('.logo img').src = 'img/logo1.png';
+    document.querySelector('.energy').src = 'img/img1.png';
+    document.querySelector('.textBox span').innerText = 'EnergyX';
+    document.querySelector('.price_tag').innerText = 'Price: ₹99';
+    document.querySelector('.circle').style.backgroundColor = '#072564';
+}
+
+function imgSlider2() {
+    document.querySelector('.logo img').src = 'img/logo2.png';
+    document.querySelector('.energy').src = 'img/img2.png';
+    document.querySelector('.textBox span').innerText = 'PowerUp';
+    document.querySelector('.price_tag').innerText = 'Price: ₹89';
+    document.querySelector('.circle').style.backgroundColor = '#b41c18';
+}
+
+function imgSlider3() {
+    document.querySelector('.logo img').src = 'img/logo3.png';
+    document.querySelector('.energy').src = 'img/img3.png';
+    document.querySelector('.textBox span').innerText = 'FreshGo';
+    document.querySelector('.price_tag').innerText = 'Price: ₹79';
+    document.querySelector('.circle').style.backgroundColor = '#f27a1a';
+}
+
+function toggleMenu() {
+    var menuToggle = document.querySelector('.toggle');
+    var navigation = document.querySelector('.navigation');
+    menuToggle.classList.toggle('active');
+    navigation.classList.toggle('active');
+}
+</script>
+
+</body>
+</html>
